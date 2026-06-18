@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio - LoL App{% endblock %}
+
+{% block content %}
+<div class="center-content">
+    <h2>Bienvenido a la enciclopedia de Campeones</h2>
+    <p>Haz clic en el logo para ver la lista de campeones.</p>
+    <a href="/champions">
+        <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo League of Legends" class="logo">
+    </a>
+</div>
+{% endblock %}

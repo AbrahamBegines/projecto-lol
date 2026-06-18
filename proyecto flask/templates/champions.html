@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Campeones - LoL App{% endblock %}
+
+{% block content %}
+<h2>Listado de Campeones</h2>
+
+<!-- Formulario con persistencia de datos[cite: 1] -->
+<form method="GET" action="/champions" class="search-form">
+    <input type="text" name="search" placeholder="Buscar por nombre..." value="{{ current_search }}">
+    
+    <select name="role">
+        <option value="">Todos los roles</option>
+        {% for role in roles %}
+            <option value="{{ role }}" {% if role == current_role %}selected{% endif %}>{{ role }}</option>
+        {% endfor %}
+    </select>
+
+    <select name="order">
+        <option value="asc" {% if current_order == 'asc' %}selected{% endif %}>A-Z</option>
+        <option value="desc" {% if current_order == 'desc' %}selected{% endif %}>Z-A</option>
+    </select>
+
+    <button type="submit">Buscar</button>
+</form>
+
+<!-- Tabla de 3 columnas[cite: 1] -->
+<table>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Rol</th>
+            <th>Acción</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for champ in champions %}
+        <tr>
+            <td><strong>{{ champ.name }}</strong></td>
+            <td>{{ champ.role }}</td>
+            <td><a href="/champion/{{ champ.id }}" class="btn-link">Ver detalle</a></td>
+        </tr>
+        {% else %}
+        <tr>
+            <td colspan="3">No se encontraron campeones.</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

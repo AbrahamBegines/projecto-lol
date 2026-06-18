@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}{{ champion.name }} - Detalle{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>{{ champion.name }}</h2>
+    <h3><em>{{ champion.title }}</em></h3>
+    <ul>
+        <li><strong>Rol:</strong> {{ champion.role }}</li>
+        <li><strong>Dificultad:</strong> {{ champion.difficulty }}</li>
+    </ul>
+    <p><strong>Descripción:</strong> {{ champion.description }}</p>
+    
+    <br>
+    <a href="/champions" class="btn-link">Volver al listado</a>
+</div>
+{% endblock %}

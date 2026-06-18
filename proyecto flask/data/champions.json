@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ahri",
+    "name": "Ahri",
+    "title": "La Mujer Zorro de Nueve Colas",
+    "role": "Mago",
+    "difficulty": "Moderada",
+    "description": "Ahri es una vastaya conectada de forma innata al poder latente de Runaterra."
+  },
+  {
+    "id": "garen",
+    "name": "Garen",
+    "title": "El Poder de Demacia",
+    "role": "Luchador",
+    "difficulty": "Baja",
+    "description": "Un guerrero orgulloso y noble, Garen lucha en las filas de la Vanguardia Intrépida."
+  },
+  {
+    "id": "zed",
+    "name": "Zed",
+    "title": "El Maestro de las Sombras",
+    "role": "Asesino",
+    "difficulty": "Alta",
+    "description": "Despiadado y sin escrúpulos, Zed es el líder de la Orden de la Sombra."
+  },
+  {
+    "id": "jinx",
+    "name": "Jinx",
+    "title": "La Bala Perdida",
+    "role": "Tirador",
+    "difficulty": "Moderada",
+    "description": "Una criminal impulsiva y maniática de Zaun, Jinx vive para sembrar el caos sin pararse a pensar en las consecuencias."
+  },
+  {
+    "id": "leona",
+    "name": "Leona",
+    "title": "El Amanecer Radiante",
+    "role": "Tanque",
+    "difficulty": "Baja",
+    "description": "Impregnada del fuego del sol, Leona es una guerrera templaria de los Solari."
+  }
+]
